@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Register</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+    <div id="maincontent">
+
+        <div id="header">
+            <img src="OIP.webp" alt="">
+            <h1> Jay's Website </h1>
+        </div>
+
+
+        <div id="navigation">
+            <div> <a href="register.html">Register</a></div>
+            <div> <a href="login.html">Log In</a></div>
+            <div> <a href="index.html">Home</a></div>
+            <div> <a href="contact.html">Contact</a></div>
+            <div> <a href="aboutus.html">About Us</a></div>
+            <div> <a href="help.html">Help</a></div>
+            <div> <a href="http://www.google.com/">Exit</a></div>
+        </div>
+
+
+        <div id="content" style="display:flex; gap:30px;">
+
+            <!-- LEFT : REGISTER -->
+            <div id="register-box">
+                <h2>Register</h2>
+                <input id="firstname" placeholder="First Name">
+                <input id="middle" placeholder="Middle Initial">
+                <input id="lastname" placeholder="Last Name">
+                <input id="age" placeholder="Age" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+                <input id="gmail" placeholder="Gmail Account">
+                <button id="registerBtn">Register</button>
+                <a href="login.html">Log In</a>
+            </div>
+
+            <!-- RIGHT : STACK DISPLAY -->
+            <div id="stackBox" style="min-width:250px; border:1px solid #ccc; padding:10px;">
+                <h3>User info</h3>
+                <div id="stackList"></div>
+            </div>
+
+        </div>
+
+
+
+
+
+        <div id="footer">
+
+            <div id="footer_content">
+                <div> <a href="http://www.facebook.com/">Facebook</a></div>
+                <div> <a href="http://www.instagram.com/">Instagram</a></div>
+                <div> <a href="http://www.tiktok.com/">Tiktok</a></div>
+                <div> <a href="http://www.gmail.com/">Gmail</a></div>
+            </div>
+
+
+            <div id="foot">
+                <h3>Thank you for visiting</h3>
+            </div>
+        </div>
+
+    </div>
+    <script src="java.js"></script>
+</body>
+
+</html>

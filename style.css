@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: blue;
+    font-family: Arial, sans-serif;
+}
+
+#maincontent {
+    object-fit: cover;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr 1fr;
+    grid-template-areas:
+        "header header header header"
+        "navigation content content content"
+        "navigation content content content"
+        "footer footer footer footer";
+}
+
+/* ========== css for header ========== */
+#header {
+    grid-area: header;
+    background-color:white;
+    color: black;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+    border: 3px solid black;
+}
+
+#header img {
+    position: absolute;
+    top: 1px;
+    left: 15px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid blue; 
+}
+
+#header h1{
+    bottom: 100px;
+}/* ========== header css end ========== */
+
+
+
+/* ========== css for navigation ==========*/
+#navigation {
+    grid-area: navigation;
+    background-color: white;
+    text-align: center;
+    padding: 30px 10px;
+    border: 3px solid black;
+}
+
+#navigation div {
+    margin: 30px 0;
+}
+
+#navigation a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#navigation a:hover {
+    color: white;
+    text-decoration: underline;
+}/* ========== navigition css end ========== */
+
+
+
+/* ========== css for content ========== */
+#content {
+    grid-area: content;
+    background-color: whitesmoke;
+    border: 3px solid black;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}/* ========== content css end ========== */
+
+
+
+/* ========== css for footer ========== */
+#footer {
+    grid-area: footer;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 8, 255);
+    border: 3px solid black;
+}
+
+#footer_content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+#footer_content a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#footer_content a:hover {
+    text-decoration: underline;
+}
+
+#foot {
+    text-align: center;
+}/* ========== footer css end ========== */
+
+
+
+/* ========== Register ui  ========== */
+#register-box {
+    background-color:violet;
+    width: 380px;
+    padding: 35px 40px;
+    border-radius: 14px;
+    border: 6px inset silver;
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.192);
+}
+
+#register-box h2 {
+    margin-bottom: 22px;
+    color:blue;
+    font-size: 24px;
+}
+
+#register-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid white;
+    font-size: 15px;
+    outline: none;
+}
+
+#register-box input:focus {
+    border-color: blue;
+    box-shadow: 0 0 6px rgba(165, 42, 42, 0.189);
+}
+
+#register-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(64, 61, 61);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#register-box button:hover {
+    background-color: #1e205a24;
+    transform: scale(1.04);
+}
+
+#register-box button:active {
+    transform: scale(0.96);
+}
+
+#register-box a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#register-box a:hover{
+    color: white;
+    text-decoration: underline;
+}/* ========== Register ui end ========== */
+
+
+/* ========== Login in ui ========== */
+#login-box {
+    background-color: white;
+    width: 340px;
+    padding: 30px 35px;
+    border-radius: 12px;
+    border: 6px inset blue;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+#login-box h2 {
+    margin-bottom: 20px;
+    color: blue;   /* change from white to blue */
+}
+
+
+#login-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 2px solid #13498b;
+    font-size: 15px;
+    outline: none;
+}
+
+#login-box input:focus {
+    border-color: white;
+    box-shadow: 0 0 6px rgba(42, 77, 165, 0.4);
+}
+
+#login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#login-box button:hover {
+    background-color: #211e5a;
+    transform: scale(1.03);
+}
+
+#login-box button:active {
+    transform: scale(0.97);
+}
+
+#login-box a{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#login-box a:hover{
+    color: white;
+    text-decoration: underline;
+}/* ========== Login in ui end ========== */
